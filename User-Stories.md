@@ -2,7 +2,7 @@
 ## 1. Splitting bills
 
 ```
-As a user who has prepaid.  
+As a user who prepaid.  
 I want to split bills with friends.  
 So that I can separate and charge bills easier.
 ```
@@ -26,7 +26,7 @@ So that I can clear my bills.
 ## 3. Check payment
 
 ```
-As a user who has prepaid.  
+As a user who prepaid.  
 I want to check whether the bills have been paid yet.  
 So that I got the full amount of cashback.
 ```
