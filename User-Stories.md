@@ -1,15 +1,35 @@
 
-|potato|ant|
-|--|--|
-|banana||
-|--|--|# # 
+## 1. Title of User Story
 
-
-1. Title of User Story
-
-As a (stakeholder | persona),
-I (want to do something | get something | achieve something)
-So that (goal | benefit).
+As a user who has prepaid.
+I want to splitting bills with friends.
+So that I can separate and charging bills more easier.
 
 Acceptance Criteria:
-Given that (precondition), When I (do something), Then (describe desired result).
+- Given that I'm a user who has prepaid, When I create bills and assign to other users, Then other users will get notification to pay their bills.
+---
+
+## 2. title2
+
+As a user who want to compensate to user who has prepaid
+I want to pay bills to a user who has prepaid.
+So that I can clear my bills.
+
+Acceptance Criteria:
+- Given that I'm a user who want to compensate to user who has prepaid, When I paid my bills, Then a user who has prepaid will get money.
+---
+
+## 3. title3
+
+As a user who has prepaid.
+I want to check whether bills has been paid yet.
+So that I got full amount of cash back.
+
+Acceptance Criteria:
+- Given that I'm a user who has prepaid, When forget who has paid
+
+
+I already check slip   
+---
+
+
