@@ -3,15 +3,17 @@ The objective of this iteration is to complete the document wiki on GitHub, Init
 
 ## Feature
 1. Create models UML
-1. Initialize the repository on Github, complete the wiki page, and development plan.
+1. Initialize the repository on GitHub, complete the wiki page, and development plan.
 1. wiki requirements page
 1. Have a CI on repository.
 
 ## Tasks
 [Project board for Iteration 1](https://github.com/orgs/WePays/projects/3/views/1)
+
 ## Acceptance Criteria 
-1. have a readable docs in wiki
-1. program has 
+1. Have a readable docs in wiki
+1. Project is ready for development.
+1. Models and diagrams are ready for development in iteration 2.
 
 ## Retrospective Summary
 tba
