@@ -13,5 +13,4 @@ The objective of this iteration is to complete the document wiki on GitHub, Init
 1. program has 
 
 ## Retrospective Summary
-
->> ...
+tba
