@@ -1,5 +1,5 @@
 ## Goal
-The objective of this iteration is to complete the document wiki on GitHub, Initialize Web, and Project setup on GitHub, .
+The objective of this iteration is to complete the document wiki on GitHub, Initialize Web, and Project setup on GitHub.
 
 ## Feature
 1. Create models UML
