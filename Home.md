@@ -6,9 +6,6 @@ Welcome to the WePay wiki!
 * [[Requirement]]
 * [[Vision Statement]]
 * [[Development Plan]]
-
-## Iteration Plan
-
 * [[Iteration 1 Plan]]
 
 ## Presentation Slide
