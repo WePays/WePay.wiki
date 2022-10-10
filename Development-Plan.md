@@ -1,4 +1,4 @@
-The application will be implemented in 8 iterations. Each iteration has a duration of 1 week.
+The application will be implemented in 7 iterations. Each iteration has a duration of 1 week.
 
 ## Timeline
 
@@ -19,9 +19,6 @@ The application will be implemented in 8 iterations. Each iteration has a durati
 |           | Unauthenticated users cannot vote, and poll detail page has a link to login page. |
 |     7     | User must authenticate (login) in order to vote.            |
 |           | Unauthenticated users cannot vote, and poll detail page has a link to login page. |
-|     8     | User must authenticate (login) in order to vote.            |
-|           | Unauthenticated users cannot vote, and poll detail page has a link to login page. |
-
 
 ### Milestones
 
