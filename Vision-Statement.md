@@ -1,8 +1,4 @@
-## Background
-
-Thailand is taking steps to become a cashless society. 
-These enable more and more people to use cashless payments, and most vendors are turning to online payment, whether it be mobile banking or QR-code Payment. 
-       
+## Background       
 Have you ever gone out to lunch with a group of people, and they order different dishes at different prices, but you still need to share the same for every meal? Alternatively, if you pay for a meal first, it's difficult to request money because we're friends. Sometimes, your friends didn't mean to forget when the account number has already been given for a long time, so your friend might forget to pay you. These are the little Pain Points that have always been a concern for many people. For this reason, we decided to create this project to solve those problems with the "WePay" web application.
 
 ## Vision
