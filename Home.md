@@ -3,7 +3,7 @@ Welcome to the WePay wiki!
 ## Documentation
 
 * [[User Stories]]
-* [[Requirement]]
+* [[Requirements]]
 * [[Vision Statement]]
 * [[Development Plan]]
 
