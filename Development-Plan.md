@@ -25,7 +25,7 @@ The application will be implemented in 7 iterations. Each iteration has a durati
 | Iteration  | Milestone              |
 |:----------:|:-----------------------|
 |      1     | Have the project repository, Wiki Page, Development Plan. |
-|            | Models and diagrams are ready for development in iteration 2. |
+|            | Models and diagrams are ready for implement in iteration 2. |
 |      2     | User can login / logout / signup. |
 |            | Homepage has a layout and navigate correctly. |
 |      3     | Users can create bills and see a list of his/her created bills. |
