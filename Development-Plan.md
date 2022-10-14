@@ -48,11 +48,10 @@ The application will be implemented in 7 iterations. Each iteration has a durati
 
 - Python - programming language for server-side web application.
 - Django web framework used for the application.
-- Python extensions as needed, such as `python-decouple` to externalize configuration.
+- Python libary as needed, such as `python-decouple` to externalize configuration.
 - GitHub as source code repository, issue tracking, and automatic testing.
 - GitHub Wiki for project documents.
 - GitHub Project for backlog, tasks, and work management.
-- VS Code IDE for coding.
 
 ## Open Issues
 to be added
