@@ -16,4 +16,19 @@ The objective of this iteration is to complete the document wiki on GitHub, Init
 1. Models and diagrams are ready for development in iteration 2.
 
 ## Retrospective Summary
-tba
+
+### What went right?
+
+
+
+### What went wrong?
+
+
+### What has been lerned?
+
+
+
+### How to improve in next iteration?
+
+* banana
+* paprica
