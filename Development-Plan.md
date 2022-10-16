@@ -52,6 +52,3 @@ The application will be implemented in 7 iterations. Each iteration has a durati
 - GitHub as source code repository, issue tracking, and automatic testing.
 - GitHub Wiki for project documents.
 - GitHub Project for backlog, tasks, and work management.
-
-## Open Issues
-to be added
