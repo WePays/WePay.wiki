@@ -4,7 +4,7 @@ Models is ready to use, web application have homepage and Authentication.
 ## Feature
 
 ## Tasks
-[Project board for Iteration 2]()
+[Project board for Iteration 2](https://github.com/orgs/WePays/projects/6)
 
 ## Acceptance Criteria 
 
