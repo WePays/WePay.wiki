@@ -7,6 +7,7 @@ Welcome to the WePay wiki!
 * [[Requirements]]
 * [[Vision Statement]]
 * [[Development Plan]]
+* [UML](https://miro.com/app/board/uXjVPPRNzu0=/?share_link_id=627880945472)
 
 ### Iteration Plan
 * [[Iteration 1]]
