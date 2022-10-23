@@ -18,9 +18,15 @@ Models is ready to use, web application have homepage and Authentication.
 ## Retrospective Summary
 
 ### What went right?
+We successfully implemented authenticated for Google, Discord, GitHub, and Homepage can navigate correctly.
 
 ### What went wrong?
+Facebook authenticated, and some models are unfinished because we started working late.
 
 ### What has been learned?
+We learned more about Django-Omise, GitHub Co-author, HTML & CSS for Django-template, and some of Tailwind CSS. 
 
 ### How to improve in next iteration?
+* Start work early
+* Study more in Django-Omise transfer API
+* Study more in Tailwind CSS 
