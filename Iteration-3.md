@@ -1,5 +1,5 @@
 ## Goal
-
+Users can create bills and see a list of his/her created bills.
 
 ## Feature
 1. 
