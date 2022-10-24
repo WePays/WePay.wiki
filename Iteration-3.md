@@ -1,5 +1,5 @@
 ## Goal
-Users can create bills and see a list of his/her created bills.
+Users can create bills and see a list of the bills they've created, and the payment model is ready to use.
 
 ## Feature
 1. Users can create bills.
@@ -11,8 +11,7 @@ Users can create bills and see a list of his/her created bills.
 ## Acceptance Criteria
 1. Users can create bills.
 1. User can see a list of his/her created bills.
-1. All CI has been checked before merge
-
+1. Before merging, all CI were checked. 
 
 ## Retrospective Summary
 
