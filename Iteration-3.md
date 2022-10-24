@@ -1,5 +1,5 @@
 ## Goal
-Models is ready to use, web application have homepage and Authentication.
+
 
 ## Feature
 1. 
