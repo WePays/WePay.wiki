@@ -12,6 +12,7 @@ Welcome to the WePay wiki!
 ### Iteration Plan
 * [[Iteration 1]]
 * [[Iteration 2]]
+* [[Iteration 3]]
 
 ## Presentation Slide
 To be added
