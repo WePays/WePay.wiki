@@ -11,7 +11,8 @@ The application will be implemented in 7 iterations. Each iteration has a durati
 |           | Web applications have a homepage and authentication.|
 |           | Web applications have layout and navigation between page.|
 |     3     | Users can create bills and see a list of his/her created bills.|
-|           | Web application can verified slip if the slip is fake or not.|
+|           | Create bills page can add topics and users to bills.|
+|           | Create bills page can automatically calculate the price for each user.|
 |     4     | User can see a list of all payments that need to be paid on "Your payments" page.|
 |           | Your payments page have layout and navigation. |
 |     5     | Web application have externalize configuration. |
@@ -29,7 +30,7 @@ The application will be implemented in 7 iterations. Each iteration has a durati
 |      2     | User can login / logout / signup. |
 |            | Homepage has a layout and navigate correctly. |
 |      3     | Users can create bills and see a list of his/her created bills. |
-|            | Slip verification can check fake slip. |
+|            | Users can add topics and assign users to the bills. |
 |      4     | Create bills/ Your Bills/ Your Payments page works correctly. |
 |      5     | Users can check the status of payments in "Your payments". |
 |      6     | Web application is ready to use. |
