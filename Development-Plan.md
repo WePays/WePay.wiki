@@ -15,6 +15,7 @@ The application will be implemented in 7 iterations. Each iteration has a durati
 |           | Create bills page can automatically calculate the price for each user.|
 |     4     | User can see a list of all payments that need to be paid on "Your payments" page.|
 |           | Your payments page have layout and navigation. |
+|           | User can select the payment method via Omise(Sandbox).|
 |     5     | Web application have externalize configuration. |
 |           | When assigned a user for repayment, a user who has been paid will show up.|
 |     6     | Web application ready to used. |
