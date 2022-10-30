@@ -16,10 +16,14 @@ Users can create bills and see a list of the bills they've created, and the paym
 ## Retrospective Summary
 
 ### What went right?
-We successfully implemented authenticated for Google, Discord, GitHub, and Homepage can navigate correctly.
+We successfully implemented create bill, payment model for Omise and cash payment, homepage and bill page.
 
 ### What went wrong?
+start work late and nav bar doesn't work on base.html.
 
 ### What has been learned?
+We learned more about form model in Django, GitHub Co-author and learn how to link HTML to backend.
 
 ### How to improve in next iteration?
+* Start work early
+* Study more HTML and CSS
