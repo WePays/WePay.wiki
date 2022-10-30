@@ -5,6 +5,7 @@ Welcome to the WePay wiki!
 * [Proposal](https://docs.google.com/document/d/1bsi3gLzUyEuyW62uFA_SIM7EPbNrkHV0ZZQ_QkNMisQ/edit?usp=sharing)
 * [[User Stories]]
 * [[Requirements]]
+* [[Install & Run]]
 * [[Vision Statement]]
 * [[Development Plan]]
 * [UML](https://miro.com/app/board/uXjVPPRNzu0=/?share_link_id=627880945472)
