@@ -16,6 +16,7 @@ Users can create bills and see a list of the bills they've created, and the paym
 ## Retrospective Summary
 
 ### What went right?
+We successfully implemented authenticated for Google, Discord, GitHub, and Homepage can navigate correctly.
 
 ### What went wrong?
 
