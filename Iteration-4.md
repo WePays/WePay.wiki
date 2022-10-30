@@ -2,16 +2,13 @@
 pass
 
 ## Feature
-1. Users can create bills.
-1. User can see a list of his/her created bills.
+pass
 
 ## Tasks
-[Project board for Iteration 3](https://github.com/orgs/WePays/projects/3/views/6)
+[Project board for Iteration 4](https://github.com/orgs/WePays/projects/3/views/6)
 
 ## Acceptance Criteria
-1. Users can create bills.
-1. User can see a list of his/her created bills.
-1. Before merging, all CI were checked. 
+pass
 
 ## Retrospective Summary
 
