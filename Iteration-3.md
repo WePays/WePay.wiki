@@ -10,8 +10,8 @@ Users can create bills and see a list of the bills they've created, and the paym
 
 ## Acceptance Criteria
 1. Users can create bills.
-1. User can see a list of his/her created bills.
-1. Before merging, all CI were checked. 
+2. User can see a list of his/her created bills.
+3. Before merging, all CI were checked. 
 
 ## Retrospective Summary
 
