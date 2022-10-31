@@ -8,7 +8,7 @@ Create bills can show detail of bill, and user can select choice of payment to p
 
 
 ## Tasks
-[Project board for Iteration 4](https://github.com/orgs/WePays/projects/3/views/6)
+[Project board for Iteration 4](https://github.com/orgs/WePays/projects/3/views/7)
 
 ## Acceptance Criteria
 Create bills/ Bills/ Payments page works correctly.
