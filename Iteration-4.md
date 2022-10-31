@@ -1,15 +1,16 @@
 ## Goal
-Create bills can show detail of bill, and user can use payment to paid.
+Create bills can show detail of bill, and user can select choice of payment to paid.
 
 ## Feature
-1. Users can see an detail his/her created bill
-1. Users can use some of payment feature.
+1. Users can see an detail his/her created bill.
+1. Users can use some of payment feature to paid base on choice.
+1. Web application has navigation bar
+
 
 ## Tasks
 [Project board for Iteration 4](https://github.com/orgs/WePays/projects/3/views/6)
 
 ## Acceptance Criteria
-pass
 
 ## Retrospective Summary
 
