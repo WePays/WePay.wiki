@@ -125,31 +125,31 @@
 
 # Code Checklist
 
-*Code format
+* Code format
 
 
-    - Naming convention ( camel case )
+    [ ] Naming convention ( camel case )
 
 
-    - Docstring
+    [ ] Docstring
 
 
-    - Indentation ( follow PEP8 by pylint )
+    [ ] Indentation ( follow PEP8 by pylint )
 
 * Test quality
 
-- code coverage above 80%
+    [ ] code coverage above 80%
 
-* URL link correctly
+    [ ] URL link correctly
 
-- All url links to the right page?
-
+    [ ] All url links to the right page?
+                             
 * Class and Function
 
-- Error and exception handling
+    [ ] Error and exception handling
 
 * Security
 
-- User authentication
+    [ ] User authentication
 
-- Externalize configuration
+[ ] Externalize configuration
