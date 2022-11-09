@@ -16,10 +16,7 @@ visit the Chain Authorization URI, read the terms, and click Authorize.
 5. Once a sub-merchant has authorized the account chain, it should appear under the Chains menu item in your dashboard.
 <img width="953" alt="image" src="https://user-images.githubusercontent.com/90590580/200820397-dd48052c-bd36-4c1a-91d6-6e959dc1a6ed.png">
 
-6. You can view a chain's details by clicking on it.
-<img width="944" alt="image" src="https://user-images.githubusercontent.com/90590580/200820948-7fdc1f9b-6e4b-47e7-8d46-8b7dff7e3254.png">
-
-7. Go back to website, and put chain id on user profile page (top-right).
-<img width="304" alt="image" src="https://user-images.githubusercontent.com/90590580/200827764-6d50afe2-b6e5-4107-a1b1-8ecf40299c34.png">
+<!--7. Go back to website, and put chain id on user profile page (top-right).
+<img width="304" alt="image" src="https://user-images.githubusercontent.com/90590580/200827764-6d50afe2-b6e5-4107-a1b1-8ecf40299c34.png">-->
 
 
