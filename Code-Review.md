@@ -152,4 +152,13 @@
 
     [ ] User authentication
 
-[ ] Externalize configuration
+    [ ] Externalize configuration
+
+# Summary
+This code review is used for detecting bugs, checking redundant code ,and code format for more readability and understanding.
+
+# Issues
+[Issues#67](https://github.com/WePays/WePay/issues/67) Payment status doesn't update.
+[Issues#68](https://github.com/WePays/WePay/issues/68) Headers can pay him/herself.
+[Issues#69](https://github.com/WePays/WePay/issues/69) When the bill is not created(initial) the bill appears on the bill page.
+[Issues#70](https://github.com/WePays/WePay/issues/70) When randomly type url it will be 404 error instead of redirect to bill page.
