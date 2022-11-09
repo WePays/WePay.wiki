@@ -1,12 +1,12 @@
 ## Instruction
 Follow the instructions below to enable account chaining: 
 
-1. Sign up/ Sign in via Omise.
+1. Sign up/ Sign in via Omise (Make sure your verify an email).
 
 2. Visit [Omise Dashboard > Settings](https://dashboard.omise.co/test/settings)
 <img width="941" alt="image" src="https://user-images.githubusercontent.com/90590580/200815785-9519c25e-cb51-4b2b-b9c9-d55ba174df2c.png">
 
-3. Click the checkbox enabling account chaining, and set the Return url to which the sub-merchant will be redirected after authorization.
+3. Click the checkbox enabling account chaining, then visit this [link](https://dashboard.omise.co/chain/authorize/pkey_test_5tgganhu45npoycv190) to chain an account.
 <img width="842" alt="image" src="https://user-images.githubusercontent.com/90590580/200816712-acf34a7e-99d6-494b-8f7f-4add20940a2b.png">
 
 4. Click Update settings and provide the generated Chain url to your sub-merchants so they can authorize account chaining. Sub-merchants must 
