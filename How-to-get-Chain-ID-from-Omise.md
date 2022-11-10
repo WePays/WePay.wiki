@@ -13,7 +13,8 @@ Follow the instructions below to enable account chaining:
 <img width="967" alt="image" src="https://user-images.githubusercontent.com/90590580/200820225-5efada82-36d7-431e-b7c0-2aa2075b9548.png">
 
 
-fetch
+5. After that come back then select fetch button, the chain id will show up.
+![image](https://user-images.githubusercontent.com/93331101/201012951-c846d094-89d6-4be9-b7af-9b7fda2677e4.png)
 
 <!--7. Go back to website, and put chain id on user profile page (top-right).
 <img width="304" alt="image" src="https://user-images.githubusercontent.com/90590580/200827764-6d50afe2-b6e5-4107-a1b1-8ecf40299c34.png">-->
