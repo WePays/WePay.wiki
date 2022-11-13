@@ -17,7 +17,7 @@ Web application have externalize configuration and User can select payment metho
 
 
 ### What Went Right
-Everything is finished. 😁😘🤗✅
+We successfully fix and complete all task on this iteration.😁😘🤗✅
 
 
 ### What Went Wrong
