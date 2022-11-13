@@ -17,12 +17,19 @@ Web application have externalize configuration and User can select payment metho
 
 
 ### What Went Right
+Everything is finished. 😁😘🤗✅
 
 
 ### What Went Wrong
+Spending too much time on this project and can not manage the time to complete an assignment in the other course.
 
 
 ### What has been learned
+How to use tailwind css and communication in group is very important. 
 
 
 ### How to improve
+* Learn more about tailwind CSS.
+* Improve your time management.
+* Enhance the presentation.
+* More communication among group members.
