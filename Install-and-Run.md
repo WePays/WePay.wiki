@@ -23,9 +23,9 @@ next, you have to create file name `.env` to configuration **note that you may g
 # your secret key will appear here
 ````
 
-`.env` file template looks like [sample.env](sample.env) you can modify value and copy it into `.env`
+`.env` file template looks like [sample.env](https://github.com/WePays/WePay/blob/main/sample.env) you can modify value and copy it into `.env`
 
-by running [`setup.sh`](setup.sh) will set everythings ready for you to running the application by typing this command
+by running [`setup.sh`](https://github.com/WePays/WePay/blob/main/setup.sh) will set everythings ready for you to running the application by typing this command
 
 you can initialize the polls by
 
