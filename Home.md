@@ -10,6 +10,7 @@ Welcome to the WePay wiki!
 * [[Development Plan]]
 * [UML](https://miro.com/app/board/uXjVPPRNzu0=/?share_link_id=627880945472)
 * [[Code Review]]
+* [[How to use WePay]]
 * [[How to get Chain ID from Omise]]
 
 ### Iteration Plan
