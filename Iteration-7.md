@@ -1,8 +1,11 @@
 ## Goal
-Improve the appearance and UX, before sending mail its goes to waiting page, redeploy to docker.
+Improve the appearance and UX, multitasking when sending mail, redeploy to Heroku, Pop up messages, 404 handler page, and QR-CODE Payment for promptpay.
 
 ## Feature
-* Waiting Page before sending mail.
+* Multitasking during sending mail (Sending mail faster).
+* QR-code for Prompt Pay Payment.
+* Pop up messages.
+* 404 handler page.
 
 ## Tasks
 [Project board for Iteration 7](https://github.com/orgs/WePays/projects/3/views/12)
@@ -15,12 +18,12 @@ Improve the appearance and UX, before sending mail its goes to waiting page, red
 ## Retrospective Summary
 
 ### What Went Right
-
+We fixed most of the bug, there were two bug left at the moment, and successfully complete our goals.
 
 ### What Went Wrong
-
+Server 500 when DEBUG=False on Heroku.
 
 ### What has been learned
+How to deployed web through Heroku, Omise generated QR-CODE, Cloudinary, Popup messages by JavaScript.
 
-### How to improve
 
