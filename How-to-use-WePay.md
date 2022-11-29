@@ -6,7 +6,20 @@
 
 ## How to create bill
 * User can create bill by clicking create bill button at bottom right.
-![image](https://user-images.githubusercontent.com/93331101/204100554-9549feb0-66ea-4d2d-b4a2-bd29809b079b.png)
+![image](https://user-images.githubusercontent.com/93331101/204645829-85591054-96c1-48a3-9ac5-9bf75020b73f.png)
+
 * User can add
-![image](https://user-images.githubusercontent.com/93331101/204100804-79ba438d-1a71-4701-b1a3-6d783b04ab8c.png)
+![image](https://user-images.githubusercontent.com/93331101/204646426-cab347fc-7b25-42e5-8b44-1e5533688ae8.png)
+
+* User can more than one topic.
+![image](https://user-images.githubusercontent.com/93331101/204646888-7e7e64d6-3a11-40a4-b398-6799f2d2d3d6.png)
+
+* Create bill by clicking create button at bottom right.
+![image](https://user-images.githubusercontent.com/93331101/204647173-a894e293-34db-4dde-b439-699c668b0194.png)
+
+* Bill will show up on the bill list and send an email to notify a payers.
+![image](https://user-images.githubusercontent.com/93331101/204647435-640fc4ca-4090-4bd7-91da-a412e253ebb6.png)
+
+
+
 
