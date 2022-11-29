@@ -16,7 +16,7 @@ Create bills/ Bills/ Payments page works correctly.
 ## Retrospective Summary
 
 ### What Went Right
-We successfully implemented navigation bar, about us page and, payment model(using polymorphism).\
+We successfully implemented navigation bar, about us page and, payment model(using polymorphism).
 
 ### What Went Wrong
 Create bills method changed from form Django to html input and cannot add multiple topic on the same page.
