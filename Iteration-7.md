@@ -13,7 +13,7 @@ Improve the appearance and UX, multitasking when sending mail, redeploy to Herok
 ## Acceptance Criteria
 * Waiting Page is finished.
 * Finish improving appearance and UX.
-* The web application is deployed on docker.
+* The web application is deployed on Heroku.
 
 ## Retrospective Summary
 
