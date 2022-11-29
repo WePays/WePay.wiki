@@ -1,6 +1,8 @@
 Table of contents:
 1. [Login Page](#login-page)
 1. [How to create bill](#how-to-create-bill)
+1. [How to pay by cash](#how-to-pay-by-cash)
+
 ## Login page
 * User need to sign-up/sign-in before using our website.
 * User can login via GitHub, Google, Line, Discord.
@@ -22,6 +24,30 @@ Table of contents:
 
 * Bill will show up on the bill list and send an email to notify a payers.
 ![image](https://user-images.githubusercontent.com/93331101/204647435-640fc4ca-4090-4bd7-91da-a412e253ebb6.png)
+
+## How to pay by cash
+* Click pay button on the payment page
+![image](https://user-images.githubusercontent.com/93331101/204649513-116808f6-3abf-46dc-8862-364805386c48.png)
+
+* Select payment type to cash then click pay button.
+![image](https://user-images.githubusercontent.com/93331101/204649624-36bb0ad5-e59f-4be3-a8fe-3034a7a55f0a.png)
+
+* Status will change to PENDING.
+![image](https://user-images.githubusercontent.com/93331101/204649813-4735e78e-f71c-4fa4-9039-c944d42a1d7f.png)
+
+* Header needs to verify the bill by confirm or reject.
+![image](https://user-images.githubusercontent.com/93331101/204650262-d9c3e648-bce6-4f67-b571-e37ca7311650.png)
+
+* After confirm the bill.
+![image](https://user-images.githubusercontent.com/93331101/204650365-1266033b-ec7a-4059-a68a-07dc57332ad5.png)
+
+* Status will change to paid and needed to click verify to closed the bill.
+![image](https://user-images.githubusercontent.com/93331101/204650595-57419c9b-bf0e-4997-8c04-f0a5ccbab8aa.png)
+
+* It will move to bill history page.
+![image](https://user-images.githubusercontent.com/93331101/204650896-f389914a-01dc-4588-a9ee-b0dd40efa4a1.png)
+
+
 
 
 
