@@ -1,3 +1,5 @@
+Table of contents:
+1. [Login Page](##Login-page)
 ## Login page
 * User need to sign-up/sign-in before using our website.
 * User can login via GitHub, Google, Line, Discord.
