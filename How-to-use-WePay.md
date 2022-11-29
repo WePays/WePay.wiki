@@ -2,6 +2,7 @@ Table of contents:
 1. [Login Page](#login-page)
 1. [How to create bill](#how-to-create-bill)
 1. [How to pay by cash](#how-to-pay-by-cash)
+1. [How to pay by internet banking](#how-to-pay-by-internet-banking)
 
 ## Login page
 * User need to sign-up/sign-in before using our website.
@@ -38,7 +39,7 @@ Table of contents:
 * Header needs to verify the bill by confirm or reject.
 ![image](https://user-images.githubusercontent.com/93331101/204650262-d9c3e648-bce6-4f67-b571-e37ca7311650.png)
 
-* After confirm the bill.
+* After confirm the bill it will goes to bill history.
 ![image](https://user-images.githubusercontent.com/93331101/204650365-1266033b-ec7a-4059-a68a-07dc57332ad5.png)
 
 * Status will change to paid and needed to click verify to closed the bill.
@@ -46,6 +47,21 @@ Table of contents:
 
 * It will move to bill history page.
 ![image](https://user-images.githubusercontent.com/93331101/204650896-f389914a-01dc-4588-a9ee-b0dd40efa4a1.png)
+
+## How to pay by internet banking
+* Header must get chain id first [(How to get chain id.)](https://github.com/WePays/WePay/wiki/How-to-get-Chain-ID-from-Omise)
+![image](https://user-images.githubusercontent.com/93331101/201012951-c846d094-89d6-4be9-b7af-9b7fda2677e4.png)
+
+* After header have chain id payers can now select more payment type.
+![image](https://user-images.githubusercontent.com/93331101/204654650-dd0509a6-5fb1-40ec-b0fd-1e74b3c72690.png)
+
+* Its will redirect to Omise payment page.
+![image](https://user-images.githubusercontent.com/93331101/204655098-b82d1f85-1bd6-44bc-b2e6-394f395b3659.png)
+
+* Payment success, the bill that we have paid will disappeared and showed on history page.
+![image](https://user-images.githubusercontent.com/93331101/204656517-9e5a2441-433e-4342-b04a-78940ea50bce.png)
+
+
 
 
 
