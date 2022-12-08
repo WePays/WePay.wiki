@@ -23,4 +23,4 @@ Welcome to the WePay wiki!
 * [[Iteration 7]]
 
 ## Presentation Slide
-To be added
+Presentation Slide is [here](https://www.canva.com/design/DAFTNoB_w1s/Uh6ZAjtxda8_jL3Pkj462Q/edit?utm_content=DAFTNoB_w1s&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
